@@ -21,12 +21,4 @@ export default defineConfig({
       }
     })
   ]
-})
-
-
-
-
-
-
-
-
+});
